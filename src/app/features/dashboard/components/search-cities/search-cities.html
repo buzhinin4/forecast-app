@@ -1,0 +1,55 @@
+<input
+  type="text"
+  [formControl]="searchControl"
+  placeholder="Enter the name of the city..."
+  class="search-input"
+  [class.loading]="isLoading"
+  [class.error]="errorMessage"
+/>
+
+<svg icon="search" class="search-svg"></svg>
+<svg icon="history" class="history-svg" (click)="toggleHistory()"></svg>
+
+@if (isLoading) {
+  <div class="no-results">
+    <app-loading size="sm"></app-loading>
+  </div>
+}
+
+@if (errorMessage && !isLoading) {
+  <div class="error-message">
+    {{ errorMessage }}
+  </div>
+}
+
+@if (suggestions.length > 0) {
+  <ul class="suggestions-list">
+    @for (suggestion of suggestions; track suggestion.place_id) {
+      <li (click)="selectCity(suggestion)" class="suggestion-item">
+        {{ suggestion.description }}
+      </li>
+    }
+  </ul>
+}
+
+@if (showNoResults && !isLoading && !errorMessage) {
+  <div class="no-results" i18n>The city was not found. Try another option.</div>
+}
+
+@if (isShowHistory()) {
+  @if (history().length) {
+    <ul class="history-list">
+      @for (city of history(); track $index) {
+        <li (click)="goToCity(city)" class="history-item">
+          {{ `${city.city}, ${city.country}` }}
+        </li>
+      }
+      <li (click)="clearHistory()" class="clear-history" i18n>
+        Clear history
+        <svg icon="bin"></svg>
+      </li>
+    </ul>
+  } @else {
+    <div class="no-results" i18n>Query history is empty, create it!</div>
+  }
+}

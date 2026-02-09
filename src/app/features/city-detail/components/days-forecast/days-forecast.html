@@ -1,0 +1,28 @@
+<h3 i18n>10-Day Forecast</h3>
+<div class="days-list">
+  @for (day of daysForecast(); track $index) {
+    <div class="day-item">
+      <span class="day-name">
+        {{ day.displayDate | weatherDatePipe | date: 'd MMMM' }}
+      </span>
+
+      <div class="day-condition">
+        <img
+          [src]="day.daytimeForecast.weatherCondition.iconBaseUri + '.png'"
+          [alt]="day.daytimeForecast.weatherCondition.type | weatherConditionPipe"
+        />
+      </div>
+
+      <div class="day-temp-range">
+        <div class="max-temp">
+          <span class="detail-label" i18n>max</span>
+          <span class="day-temp">{{ day.maxTemperature?.degrees }}°{{ temperatureUnit() }}</span>
+        </div>
+        <div class="min-temp">
+          <span class="detail-label" i18n>min</span>
+          <span class="day-temp">{{ day.minTemperature?.degrees }}°{{ temperatureUnit() }}</span>
+        </div>
+      </div>
+    </div>
+  }
+</div>

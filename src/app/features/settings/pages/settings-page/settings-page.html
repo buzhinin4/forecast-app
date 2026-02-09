@@ -1,0 +1,99 @@
+<div class="settings-container">
+  <div class="settings-header">
+    <button class="go-back" (click)="goBack()">
+      <svg icon="back"></svg>
+    </button>
+    <h1 class="settings-title" i18n>Settings</h1>
+    <button class="log-out" (click)="logOut()">
+      <svg icon="log-out"></svg>
+    </button>
+  </div>
+
+  <div class="settings-content">
+    <div class="settings-section">
+      <div class="settings-item" (click)="toggleUnitsOfMeasurement()">
+        <div class="settings-item-info">
+          <div class="settings-icon">
+            <svg icon="thermometer"></svg>
+          </div>
+          <div class="settings-text">
+            <h3 i18n>Units of measurement</h3>
+            <p i18n>Choose temperature unit</p>
+          </div>
+        </div>
+        <div class="settings-value">°{{ temperatureUnit() }}</div>
+      </div>
+
+      <div class="settings-item" (click)="toggleTheme()">
+        <div class="settings-item-info">
+          <div class="settings-icon">
+            <svg [icon]="themeSignal() === 'light' ? 'sun' : 'moon'"></svg>
+          </div>
+          <div class="settings-text">
+            <h3 i18n>Theme</h3>
+            <p i18n>
+              @if (themeSignal() === 'light') {
+                Light mode
+              } @else {
+                Dark mode
+              }
+            </p>
+          </div>
+        </div>
+        <div class="theme-toggle">
+          <span class="toggle-label" i18n>Light</span>
+          <div class="toggle-switch" [class.active]="themeSignal() === 'dark'">
+            <div class="toggle-slider"></div>
+          </div>
+          <span class="toggle-label" i18n>Dark</span>
+        </div>
+      </div>
+
+      <div class="settings-item" (click)="toggleLocalization()">
+        <div class="settings-item-info">
+          <div class="settings-icon">
+            <svg icon="language"></svg>
+          </div>
+          <div class="settings-text">
+            <h3 i18n>Language</h3>
+            <p i18n>App interface language</p>
+          </div>
+        </div>
+        <div class="settings-value with-flag">
+          @if (localization() === 'us') {
+            <img src="/assets/imgs/us-flag.png" alt="EN" class="language-flag" />
+            <span i18n>English</span>
+          } @else {
+            <img src="/assets/imgs/ru-flag.png" alt="РУ" class="language-flag" />
+            <span i18n>Русский</span>
+          }
+        </div>
+      </div>
+
+      <div class="settings-item city-selector">
+        <div class="settings-item-info">
+          <div class="settings-icon">
+            <svg icon="location"></svg>
+          </div>
+          <div class="settings-text">
+            <h3 i18n>Default City</h3>
+            <p i18n>Select city to show on startup</p>
+          </div>
+        </div>
+        <div class="city-select-wrapper">
+          <select
+            name="city"
+            class="city-select"
+            [formControl]="cityControl"
+            [compareWith]="compareCities"
+          >
+            <option [ngValue]="null" i18n>None</option>
+            @for (city of favoritesCities(); track $index) {
+              <option [ngValue]="city">{{ city.city }}, {{ city.country }}</option>
+            }
+          </select>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

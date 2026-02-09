@@ -1,0 +1,8 @@
+<div
+  class="loading-indicator"
+  [class.sm-loading-indicator]="size === 'sm'"
+  [class.md-loading-indicator]="size === 'md'"
+>
+  <div class="spinner" [class.sm-spinner]="size === 'sm'" [class.md-spinner]="size === 'md'"></div>
+  <span i18n>Loading...</span>
+</div>

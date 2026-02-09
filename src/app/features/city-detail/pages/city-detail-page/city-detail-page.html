@@ -1,0 +1,58 @@
+<div class="city-detail-header">
+  <button class="go-back" (click)="goBack()">
+    <svg icon="back"></svg>
+  </button>
+  <div class="header__navigation">
+    <button (click)="toggleComparisonCity()" i18n>
+      @if (isComparisonCity()) {
+        Remove from comparison
+      } @else {
+        Add to comparison
+      }
+      <svg icon="compare" class="svg-compare"></svg>
+    </button>
+    @if (isAdmin()) {
+      <button class="pin" (click)="togglePopular()">
+        <svg [icon]="isPin() ? 'unpin' : 'pin'"></svg>
+      </button>
+    } @else {
+      <button class="favorite" (click)="toggleFavorite()">
+        <svg [icon]="isFavorite() ? 'favorite-filled' : 'favorite'"></svg>
+      </button>
+    }
+  </div>
+</div>
+
+<div class="city-detail-info">
+  @if (currentWeather()) {
+    <div class="city-detail-info_header">
+      <h2>{{ city() }}</h2>
+      <p>{{ country() }}</p>
+    </div>
+
+    <app-current-weather
+      [currentWeather]="currentWeather()"
+      [temperatureUnit]="temperatureUnit()"
+    ></app-current-weather>
+
+    @if (hourlyForecast().length > 0) {
+      <app-hourly-forecast
+        [hourlyForecast]="hourlyForecast()"
+        [temperatureUnit]="temperatureUnit()"
+      ></app-hourly-forecast>
+    }
+
+    @if (daysForecast().length > 0) {
+      <app-days-forecast
+        [daysForecast]="daysForecast()"
+        [temperatureUnit]="temperatureUnit()"
+      ></app-days-forecast>
+    }
+
+    @if (historyForecast().length > 0) {
+      <app-history-forecast [historyForecast]="historyForecast()"></app-history-forecast>
+    }
+  } @else {
+    <app-loading></app-loading>
+  }
+</div>

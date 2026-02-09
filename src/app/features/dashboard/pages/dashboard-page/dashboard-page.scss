@@ -1,0 +1,119 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+  .header {
+    background-color: var(--color-bg-accent);
+    padding: var(--gap-sm) var(--gap-md);
+
+    .header__info {
+      margin-bottom: var(--gap-md);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .header__navigation {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: var(--gap-sm);
+
+        button {
+          padding: var(--gap-sm);
+          border-radius: var(--radius-md);
+          border: var(--border-md) solid var(--color-border);
+          background-color: var(--color-btn-secondary);
+          box-shadow: var(--shadow-sm);
+          transition: all var(--transition-fast);
+          display: flex;
+          align-items: center;
+          justify-content: center;
+
+          .svg-compare {
+            margin-left: var(--gap-sm);
+          }
+
+          svg {
+            color: var(--color-text-main);
+            width: var(--svg-sm);
+            height: var(--svg-sm);
+          }
+
+          &:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-1px);
+          }
+
+          &:active {
+            transform: translateY(0);
+          }
+        }
+      }
+    }
+  }
+
+  .cities {
+    flex: 1;
+    height: 100%;
+    margin: var(--gap-sm) var(--gap-md);
+    padding: var(--gap-md);
+    background-color: var(--color-bg-main);
+    box-shadow: var(--shadow-lg);
+    border-radius: var(--radius-lg);
+
+    .filters-list {
+      display: flex;
+      overflow-x: auto;
+      gap: var(--gap-sm);
+      padding: var(--gap-sm) 0;
+      margin-bottom: var(--gap-sm);
+      flex-wrap: nowrap;
+
+      .filters-item {
+        padding: var(--gap-sm) var(--gap-sm);
+        border-radius: var(--radius-md);
+        border: var(--border-md) solid var(--color-border);
+        background-color: var(--color-bg-accent);
+        box-shadow: var(--shadow-sm);
+        transition: all var(--transition-fast);
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        min-width: fit-content;
+        white-space: nowrap;
+      }
+
+      .active-filter {
+        background-color: var(--color-btn-primary);
+        color: var(--color-btn-primary-text);
+      }
+    }
+
+    .favorite-cities-section,
+    .popular-cities-section {
+      h2 {
+        margin-bottom: var(--gap-sm);
+      }
+    }
+
+    .favorite-cities-section {
+      margin-bottom: var(--gap-sm);
+    }
+
+    .favorite-cities,
+    .popular-cities {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      grid-gap: var(--gap-sm);
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  .header__info {
+    flex-direction: column;
+    gap: var(--gap-sm);
+  }
+}

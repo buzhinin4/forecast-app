@@ -1,0 +1,78 @@
+<div class="general-information-section">
+  <div class="temperature-section">
+    <h1 class="current-temperature">{{ currentTemperature }}°{{ temperatureUnit() }}</h1>
+    <p i18n>Feels like {{ feelsLikeTemperature }}°{{ temperatureUnit() }}</p>
+  </div>
+
+  <div class="weather-condition">
+    <img [src]="weatherIcon" [alt]="weatherCondition | weatherConditionPipe" />
+    <p>{{ weatherCondition | weatherConditionPipe }}</p>
+  </div>
+</div>
+
+<div class="weather-advisory">
+  <h4>Weather advisory</h4>
+  <p>{{ weatherCondition | weatherConditionRecommendationPipe }}</p>
+</div>
+
+<div class="weather-details">
+  <div class="detail-item">
+    <div class="detail-icon">
+      <svg icon="humidity"></svg>
+    </div>
+    <div class="detail-content">
+      <span class="detail-label" i18n>Humidity</span>
+      <h4 class="detail-value">{{ humidity }}%</h4>
+    </div>
+  </div>
+
+  <div class="detail-item">
+    <div class="detail-icon">
+      <svg icon="pressure"></svg>
+    </div>
+    <div class="detail-content">
+      <span class="detail-label" i18n>Pressure</span>
+      <h4 class="detail-value">{{ airPressure }} hPa</h4>
+    </div>
+  </div>
+
+  <div class="detail-item">
+    <div class="detail-icon">
+      <svg icon="wind"></svg>
+    </div>
+    <div class="detail-content">
+      <span class="detail-label" i18n>Wind</span>
+      <h4 class="detail-value" i18n>{{ windSpeed }} km/h {{ windDirection }}</h4>
+    </div>
+  </div>
+
+  <div class="detail-item">
+    <div class="detail-icon">
+      <svg icon="visibility"></svg>
+    </div>
+    <div class="detail-content">
+      <span class="detail-label" i18n>Visibility</span>
+      <h4 class="detail-value" i18n>{{ visibility }} km</h4>
+    </div>
+  </div>
+
+  <div class="detail-item">
+    <div class="detail-icon">
+      <svg icon="precipitation"></svg>
+    </div>
+    <div class="detail-content">
+      <span class="detail-label" i18n>Precipitation</span>
+      <h4 class="detail-value" i18n>{{ precipitation }} mm</h4>
+    </div>
+  </div>
+
+  <div class="detail-item">
+    <div class="detail-icon">
+      <svg icon="uv-index"></svg>
+    </div>
+    <div class="detail-content">
+      <span class="detail-label" i18n>UV Index</span>
+      <h4 class="detail-value">{{ uvIndex }}</h4>
+    </div>
+  </div>
+</div>

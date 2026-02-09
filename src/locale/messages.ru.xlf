@@ -1,0 +1,1387 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en-US" target-language="ru" datatype="plaintext" original="ng2.template">
+    <body>
+      <trans-unit id="authSuccessAdmin" datatype="html">
+        <source>Successfully logged in as administrator</source>
+        <target>Успешный вход как администратор</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/services/auth-service.ts</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="authSuccessUser" datatype="html">
+        <source>Successfully logged in as user</source>
+        <target>Успешный вход как пользователь</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/services/auth-service.ts</context>
+          <context context-type="linenumber">14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="authInvalidCredentials" datatype="html">
+        <source>Incorrect login or password</source>
+        <target>Неверный логин или пароль</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/services/auth-service.ts</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="authUserExist" datatype="html">
+        <source>User with this login already exists</source>
+        <target>Пользователь с таким логином уже существует</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/services/auth-service.ts</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="authError" datatype="html">
+        <source>Oops, try again later</source>
+        <target>Упс, попробуйте позже</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/services/auth-service.ts</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5062729601674434244" datatype="html">
+        <source><x id="START_BLOCK_IF" equiv-text="@if (isSignIn) {"/> Sign in <x id="CLOSE_BLOCK_IF" equiv-text="}"/><x id="START_BLOCK_ELSE" equiv-text="@else {"/> Sign up <x id="CLOSE_BLOCK_ELSE" equiv-text="}"/></source>
+        <target><x id="START_BLOCK_IF" equiv-text="@if (isSignIn) {"/> Войти <x id="CLOSE_BLOCK_IF" equiv-text="}"/><x id="START_BLOCK_ELSE" equiv-text="@else {"/> Зарегистрироваться <x id="CLOSE_BLOCK_ELSE" equiv-text="}"/></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/components/auth-form/auth-form.html</context>
+          <context context-type="linenumber">5,12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7708270344948043036" datatype="html">
+        <source> <x id="INTERPOLATION" equiv-text="{{ isSignIn ? 'Sign in' : 'Sign up' }}"/> </source>
+        <target> <x id="INTERPOLATION" equiv-text="{{ isSignIn ? 'Войти' : 'Зарегистрироваться' }}"/> </target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/components/auth-form/auth-form.html</context>
+          <context context-type="linenumber">43,45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6767718799624255489" datatype="html">
+        <source> Sign in with Google </source>
+        <target> Войти через Google </target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/components/auth-form/auth-form.html</context>
+          <context context-type="linenumber">47,48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6058403746645488609" datatype="html">
+        <source><x id="START_BLOCK_IF" equiv-text="@if (isSignIn) {"/> Don't have account? <x id="START_LINK" ctype="x-a" equiv-text="&lt;a routerLink=&quot;/auth/register&quot;&gt;"/>Sign up now<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="CLOSE_BLOCK_IF" equiv-text="}"/><x id="START_BLOCK_ELSE" equiv-text="@else {"/> Do you have account? <x id="START_LINK_1" equiv-text="&lt;a routerLink=&quot;/auth/login&quot;&gt;"/>Sign in now<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="CLOSE_BLOCK_ELSE" equiv-text="}"/></source>
+        <target><x id="START_BLOCK_IF" equiv-text="@if (isSignIn) {"/> Нет аккаунта? <x id="START_LINK" ctype="x-a" equiv-text="&lt;a routerLink=&quot;/auth/register&quot;&gt;"/>Зарегистрируйтесь сейчас<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="CLOSE_BLOCK_IF" equiv-text="}"/><x id="START_BLOCK_ELSE" equiv-text="@else {"/> Уже есть аккаунт? <x id="START_LINK_1" equiv-text="&lt;a routerLink=&quot;/auth/login&quot;&gt;"/>Войдите сейчас<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="CLOSE_BLOCK_ELSE" equiv-text="}"/></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/components/auth-form/auth-form.html</context>
+          <context context-type="linenumber">52,60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="emailLabel" datatype="html">
+        <source>Email</source>
+        <target>Email</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/authorization-page/authorization-page.ts</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/registration-page/registration-page.ts</context>
+          <context context-type="linenumber">57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="emailPlaceholder" datatype="html">
+        <source>Enter your email</source>
+        <target>Введите ваш email</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/authorization-page/authorization-page.ts</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/registration-page/registration-page.ts</context>
+          <context context-type="linenumber">60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="emailRequired" datatype="html">
+        <source>Email is required</source>
+        <target>Email обязателен</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/authorization-page/authorization-page.ts</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/registration-page/registration-page.ts</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="emailInvalid" datatype="html">
+        <source>Please enter a valid email address</source>
+        <target>Пожалуйста, введите корректный email</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/authorization-page/authorization-page.ts</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/registration-page/registration-page.ts</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="passwordLabel" datatype="html">
+        <source>Password</source>
+        <target>Пароль</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/authorization-page/authorization-page.ts</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="passwordPlaceholder" datatype="html">
+        <source>Enter a password</source>
+        <target>Введите пароль</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/authorization-page/authorization-page.ts</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="passwordRequired" datatype="html">
+        <source>Password is required</source>
+        <target>Пароль обязателен</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/authorization-page/authorization-page.ts</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/registration-page/registration-page.ts</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="passwordMinLength" datatype="html">
+        <source>Password must be at least 6 characters</source>
+        <target>Пароль должен быть не менее 6 символов</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/authorization-page/authorization-page.ts</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/registration-page/registration-page.ts</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="incorrectCredentials" datatype="html">
+        <source>Incorrect login or password</source>
+        <target>Неверный логин или пароль</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/authorization-page/authorization-page.ts</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="serverError" datatype="html">
+        <source>Server error, please try again later</source>
+        <target>Ошибка сервера, пожалуйста, попробуйте позже</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/authorization-page/authorization-page.ts</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/registration-page/registration-page.ts</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="nameLabel" datatype="html">
+        <source>Name</source>
+        <target>Имя</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/registration-page/registration-page.ts</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="namePlaceholder" datatype="html">
+        <source>Enter your name</source>
+        <target>Введите ваше имя</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/registration-page/registration-page.ts</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="nameRequired" datatype="html">
+        <source>Name is required</source>
+        <target>Имя обязательно</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/registration-page/registration-page.ts</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="newPasswordLabel" datatype="html">
+        <source>Password</source>
+        <target>Пароль</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/registration-page/registration-page.ts</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="newPasswordPlaceholder" datatype="html">
+        <source>Create a password</source>
+        <target>Создайте пароль</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/registration-page/registration-page.ts</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="confirmPasswordLabel" datatype="html">
+        <source>Confirm Password</source>
+        <target>Подтвердите пароль</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/registration-page/registration-page.ts</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="confirmPasswordPlaceholder" datatype="html">
+        <source>Confirm your password</source>
+        <target>Подтвердите ваш пароль</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/registration-page/registration-page.ts</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="confirmPasswordRequired" datatype="html">
+        <source>Please confirm your password</source>
+        <target>Пожалуйста, подтвердите пароль</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/registration-page/registration-page.ts</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="passwordMismatch" datatype="html">
+        <source>Passwords do not match</source>
+        <target>Пароли не совпадают</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/registration-page/registration-page.ts</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="userExist" datatype="html">
+        <source>User with this login already exists</source>
+        <target>Пользователь с таким логином уже существует</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/auth/pages/registration-page/registration-page.ts</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="644944461905838016" datatype="html">
+        <source>Detailed Comparison</source>
+        <target>Детальное сравнение</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-comparison/current-comparison.html</context>
+          <context context-type="linenumber">1,2</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9079143231473125231" datatype="html">
+        <source>Metric</source>
+        <target>Показатель</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-comparison/current-comparison.html</context>
+          <context context-type="linenumber">6,7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2592368582911584624" datatype="html">
+        <source>Temperature</source>
+        <target>Температура</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-comparison/current-comparison.html</context>
+          <context context-type="linenumber">14,15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7067639730024846238" datatype="html">
+        <source>Feels like</source>
+        <target>Ощущается как</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-comparison/current-comparison.html</context>
+          <context context-type="linenumber">20,21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2417689777040125616" datatype="html">
+        <source>Weather condition</source>
+        <target>Погодные условия</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-comparison/current-comparison.html</context>
+          <context context-type="linenumber">26,27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1403671235176659940" datatype="html">
+        <source>Humidity</source>
+        <target>Влажность</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-comparison/current-comparison.html</context>
+          <context context-type="linenumber">32,33</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-weather/current-weather.html</context>
+          <context context-type="linenumber">24,25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1265112965770921029" datatype="html">
+        <source>Pressure</source>
+        <target>Давление</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-comparison/current-comparison.html</context>
+          <context context-type="linenumber">38,39</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-weather/current-weather.html</context>
+          <context context-type="linenumber">34,35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="415529605032527324" datatype="html">
+        <source><x id="INTERPOLATION" equiv-text="{{ weather.airPressure }}"/> hPa</source>
+        <target><x id="INTERPOLATION" equiv-text="{{ weather.airPressure }}"/> гПа</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-comparison/current-comparison.html</context>
+          <context context-type="linenumber">40,41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7267591738975615748" datatype="html">
+        <source>Wind</source>
+        <target>Ветер</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-comparison/current-comparison.html</context>
+          <context context-type="linenumber">44,45</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-weather/current-weather.html</context>
+          <context context-type="linenumber">44,45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="615248146282498049" datatype="html">
+        <source><x id="INTERPOLATION" equiv-text="{{ weather.windSpeed }}"/> km/h <x id="INTERPOLATION_1" equiv-text="{{ weather.windDirection }}"/></source>
+        <target><x id="INTERPOLATION" equiv-text="{{ weather.windSpeed }}"/> км/ч <x id="INTERPOLATION_1" equiv-text="{{ weather.windDirection }}"/></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-comparison/current-comparison.html</context>
+          <context context-type="linenumber">46,48</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-weather/current-weather.html</context>
+          <context context-type="linenumber">45,47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8271357500216966879" datatype="html">
+        <source>Visibility</source>
+        <target>Видимость</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-comparison/current-comparison.html</context>
+          <context context-type="linenumber">50,51</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-weather/current-weather.html</context>
+          <context context-type="linenumber">54,55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3080354637208135595" datatype="html">
+        <source><x id="INTERPOLATION" equiv-text="{{ weather.visibility }}"/> km</source>
+        <target><x id="INTERPOLATION" equiv-text="{{ weather.visibility }}"/> км</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-comparison/current-comparison.html</context>
+          <context context-type="linenumber">52,53</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-weather/current-weather.html</context>
+          <context context-type="linenumber">55,56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="67351153605649502" datatype="html">
+        <source>Precipitation</source>
+        <target>Осадки</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-comparison/current-comparison.html</context>
+          <context context-type="linenumber">56,57</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-weather/current-weather.html</context>
+          <context context-type="linenumber">64,65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3810556213364525971" datatype="html">
+        <source><x id="INTERPOLATION" equiv-text="{{ weather.precipitation }}"/> mm</source>
+        <target><x id="INTERPOLATION" equiv-text="{{ weather.precipitation }}"/> мм</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-comparison/current-comparison.html</context>
+          <context context-type="linenumber">58,59</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-weather/current-weather.html</context>
+          <context context-type="linenumber">65,66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1254434809546707710" datatype="html">
+        <source>UV Index</source>
+        <target>УФ-индекс</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-comparison/current-comparison.html</context>
+          <context context-type="linenumber">62,63</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-weather/current-weather.html</context>
+          <context context-type="linenumber">74,75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5894942386210986173" datatype="html">
+        <source>Feels like <x id="INTERPOLATION" equiv-text="{{ feelsLikeTemperature }}"/>°<x id="INTERPOLATION_1" equiv-text="{{ temperatureUnit() }}"/></source>
+        <target>Ощущается как <x id="INTERPOLATION" equiv-text="{{ feelsLikeTemperature }}"/>°<x id="INTERPOLATION_1" equiv-text="{{ temperatureUnit() }}"/></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/current-weather/current-weather.html</context>
+          <context context-type="linenumber">4,7</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/components/city-card/city-card.html</context>
+          <context context-type="linenumber">33,35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1064429660793924060" datatype="html">
+        <source>10-Day Forecast</source>
+        <target>Прогноз на 10 дней</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/days-forecast/days-forecast.html</context>
+          <context context-type="linenumber">1,2</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5386793486940113646" datatype="html">
+        <source>max</source>
+        <target>макс</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/days-forecast/days-forecast.html</context>
+          <context context-type="linenumber">18,19</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/components/city-card/city-card.html</context>
+          <context context-type="linenumber">39,40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3901733599428143571" datatype="html">
+        <source>min</source>
+        <target>мин</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/days-forecast/days-forecast.html</context>
+          <context context-type="linenumber">22,23</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/components/city-card/city-card.html</context>
+          <context context-type="linenumber">43,44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7282691529527013618" datatype="html">
+        <source>Temperature Comparison - Last Day</source>
+        <target>Сравнение температур - Последние сутки</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/history-comparison/history-comparison.html</context>
+          <context context-type="linenumber">1,2</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="timeAxisLabel" datatype="html">
+        <source>Time (hours)</source>
+        <target>Время (часы)</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/history-comparison/history-comparison.ts</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/history-forecast/history-forecast.ts</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="temperatureAxisLabel" datatype="html">
+        <source>Temperature (°<x id="PH" equiv-text="this.temperatureUnit()"/>)</source>
+        <target>Температура (°<x id="PH" equiv-text="this.temperatureUnit()"/>)</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/history-comparison/history-comparison.ts</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/history-forecast/history-forecast.ts</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2547810180470814327" datatype="html">
+        <source>History hourly Forecast</source>
+        <target>Исторический почасовой прогноз</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/history-forecast/history-forecast.html</context>
+          <context context-type="linenumber">1,2</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2012842632556095383" datatype="html">
+        <source>Hourly Forecast</source>
+        <target>Почасовой прогноз</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/components/hourly-forecast/hourly-forecast.html</context>
+          <context context-type="linenumber">1,2</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8582048268414182294" datatype="html">
+        <source><x id="START_BLOCK_IF" equiv-text="@if (isComparisonCity()) {"/> Remove from comparison <x id="CLOSE_BLOCK_IF" equiv-text="}"/><x id="START_BLOCK_ELSE" equiv-text="@else {"/> Add to comparison <x id="CLOSE_BLOCK_ELSE" equiv-text="}"/><x id="START_TAG__SVG_SVG" ctype="x-_svg_svg" equiv-text="&lt;svg icon=&quot;compare&quot; class=&quot;svg-compare&quot;&gt;"/><x id="CLOSE_TAG__SVG_SVG" ctype="x-_svg_svg" equiv-text="&lt;/svg&gt;"/></source>
+        <target><x id="START_BLOCK_IF" equiv-text="@if (isComparisonCity()) {"/> Убрать из сравнения <x id="CLOSE_BLOCK_IF" equiv-text="}"/><x id="START_BLOCK_ELSE" equiv-text="@else {"/> Добавить к сравнению <x id="CLOSE_BLOCK_ELSE" equiv-text="}"/><x id="START_TAG__SVG_SVG" ctype="x-_svg_svg" equiv-text="&lt;svg icon=&quot;compare&quot; class=&quot;svg-compare&quot;&gt;"/><x id="CLOSE_TAG__SVG_SVG" ctype="x-_svg_svg" equiv-text="&lt;/svg&gt;"/></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/pages/city-detail-page/city-detail-page.html</context>
+          <context context-type="linenumber">7,14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="805231084982577102" datatype="html">
+        <source>Compare Cities</source>
+        <target>Сравнить города</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/pages/compare-city-page/compare-city-page.html</context>
+          <context context-type="linenumber">8,9</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8310940604184433760" datatype="html">
+        <source>You have not selected cities for comparison</source>
+        <target>Вы не выбрали города для сравнения</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/city-detail/pages/compare-city-page/compare-city-page.html</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2797084664490085965" datatype="html">
+        <source>The city was not found. Try another option.</source>
+        <target>Город не найден. Попробуйте другой вариант.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/search-cities/search-cities.html</context>
+          <context context-type="linenumber">36,38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6394317222737123297" datatype="html">
+        <source> Clear history <x id="START_TAG__SVG_SVG" ctype="x-_svg_svg" equiv-text="&lt;svg icon=&quot;bin&quot;&gt;"/><x id="CLOSE_TAG__SVG_SVG" ctype="x-_svg_svg" equiv-text="&lt;/svg&gt;"/></source>
+        <target> Очистить историю <x id="START_TAG__SVG_SVG" ctype="x-_svg_svg" equiv-text="&lt;svg icon=&quot;bin&quot;&gt;"/><x id="CLOSE_TAG__SVG_SVG" ctype="x-_svg_svg" equiv-text="&lt;/svg&gt;"/></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/search-cities/search-cities.html</context>
+          <context context-type="linenumber">48,51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6534751120135175765" datatype="html">
+        <source>Query history is empty, create it!</source>
+        <target>История запросов пуста, создайте её!</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/search-cities/search-cities.html</context>
+          <context context-type="linenumber">53,54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3777187140592993157" datatype="html">
+        <source>Glad to see you, <x id="INTERPOLATION" equiv-text="{{ authUser!.name }}"/></source>
+        <target>Рады видеть вас, <x id="INTERPOLATION" equiv-text="{{ authUser!.name }}"/></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/pages/dashboard-page/dashboard-page.html</context>
+          <context context-type="linenumber">4,5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2990988707643031093" datatype="html">
+        <source> Compare cities <x id="START_TAG__SVG_SVG" ctype="x-_svg_svg" equiv-text="&lt;svg icon=&quot;compare&quot; class=&quot;svg-compare&quot;&gt;"/><x id="CLOSE_TAG__SVG_SVG" ctype="x-_svg_svg" equiv-text="&lt;/svg&gt;"/></source>
+        <target> Сравнить города <x id="START_TAG__SVG_SVG" ctype="x-_svg_svg" equiv-text="&lt;svg icon=&quot;compare&quot; class=&quot;svg-compare&quot;&gt;"/><x id="CLOSE_TAG__SVG_SVG" ctype="x-_svg_svg" equiv-text="&lt;/svg&gt;"/></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/pages/dashboard-page/dashboard-page.html</context>
+          <context context-type="linenumber">9,12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="426692173969510158" datatype="html">
+        <source>Favorite cities</source>
+        <target>Избранные города</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/pages/dashboard-page/dashboard-page.html</context>
+          <context context-type="linenumber">37,38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8690971256494094140" datatype="html">
+        <source>Most popular cities</source>
+        <target>Самые популярные города</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/pages/dashboard-page/dashboard-page.html</context>
+          <context context-type="linenumber">48,49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="797101664329534863" datatype="html">
+        <source>Oops, you're lost, we don't have a resource like that.</source>
+        <target>Упс, вы потерялись, у нас нет такого ресурса.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/error404/pages/error404-page/error404-page.html</context>
+          <context context-type="linenumber">3,4</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="734934965373819800" datatype="html">
+        <source>Go back</source>
+        <target>Вернуться</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/error404/pages/error404-page/error404-page.html</context>
+          <context context-type="linenumber">4,5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4930506384627295710" datatype="html">
+        <source>Settings</source>
+        <target>Настройки</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/settings/pages/settings-page/settings-page.html</context>
+          <context context-type="linenumber">6,7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6780148482174291316" datatype="html">
+        <source>Units of measurement</source>
+        <target>Единицы измерения</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/settings/pages/settings-page/settings-page.html</context>
+          <context context-type="linenumber">20,21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1030424128768527901" datatype="html">
+        <source>Choose temperature unit</source>
+        <target>Выберите единицу измерения температуры</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/settings/pages/settings-page/settings-page.html</context>
+          <context context-type="linenumber">21,22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7103588127254721505" datatype="html">
+        <source>Theme</source>
+        <target>Тема</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/settings/pages/settings-page/settings-page.html</context>
+          <context context-type="linenumber">33,34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5599442541270964119" datatype="html">
+        <source><x id="START_BLOCK_IF" equiv-text="@if (themeSignal() === 'light') {"/> Light mode <x id="CLOSE_BLOCK_IF" equiv-text="}"/><x id="START_BLOCK_ELSE" equiv-text="@else {"/> Dark mode <x id="CLOSE_BLOCK_ELSE" equiv-text="}"/></source>
+        <target><x id="START_BLOCK_IF" equiv-text="@if (themeSignal() === 'light') {"/> Светлый режим <x id="CLOSE_BLOCK_IF" equiv-text="}"/><x id="START_BLOCK_ELSE" equiv-text="@else {"/> Тёмный режим <x id="CLOSE_BLOCK_ELSE" equiv-text="}"/></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/settings/pages/settings-page/settings-page.html</context>
+          <context context-type="linenumber">35,41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="413116577994876478" datatype="html">
+        <source>Light</source>
+        <target>Светлая</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/settings/pages/settings-page/settings-page.html</context>
+          <context context-type="linenumber">44,45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3892161059518616136" datatype="html">
+        <source>Dark</source>
+        <target>Тёмная</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/settings/pages/settings-page/settings-page.html</context>
+          <context context-type="linenumber">48,49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2826581353496868063" datatype="html">
+        <source>Language</source>
+        <target>Язык</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/settings/pages/settings-page/settings-page.html</context>
+          <context context-type="linenumber">58,59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4133123722308331636" datatype="html">
+        <source>App interface language</source>
+        <target>Язык интерфейса приложения</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/settings/pages/settings-page/settings-page.html</context>
+          <context context-type="linenumber">59,60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5866254605255506989" datatype="html">
+        <source>English</source>
+        <target>Английский</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/settings/pages/settings-page/settings-page.html</context>
+          <context context-type="linenumber">65,66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7115429818835364992" datatype="html">
+        <source>Русский</source>
+        <target>Русский</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/settings/pages/settings-page/settings-page.html</context>
+          <context context-type="linenumber">68,69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4792067202770469428" datatype="html">
+        <source>Default City</source>
+        <target>Город по умолчанию</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/settings/pages/settings-page/settings-page.html</context>
+          <context context-type="linenumber">79,80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="701721777108122260" datatype="html">
+        <source>Select city to show on startup</source>
+        <target>Выберите город для показа при запуске</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/settings/pages/settings-page/settings-page.html</context>
+          <context context-type="linenumber">80,81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6252070156626006029" datatype="html">
+        <source>None</source>
+        <target>Нет</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/settings/pages/settings-page/settings-page.html</context>
+          <context context-type="linenumber">90,91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3894950702316166331" datatype="html">
+        <source>Loading...</source>
+        <target>Загрузка...</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/components/loading/loading.html</context>
+          <context context-type="linenumber">7,8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherUnspecified" datatype="html">
+        <source>Weather conditions unspecified</source>
+        <target>Погодные условия не указаны</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">4</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherClear" datatype="html">
+        <source>Clear</source>
+        <target>Ясно</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherMostlyClear" datatype="html">
+        <source>Mostly clear</source>
+        <target>В основном ясно</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">6</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherPartlyCloudy" datatype="html">
+        <source>Partly cloudy</source>
+        <target>Переменная облачность</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherMostlyCloudy" datatype="html">
+        <source>Mostly cloudy</source>
+        <target>В основном облачно</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherCloudy" datatype="html">
+        <source>Cloudy</source>
+        <target>Облачно</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">9</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherWindy" datatype="html">
+        <source>Windy</source>
+        <target>Ветрено</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherWindAndRain" datatype="html">
+        <source>Wind and rain</source>
+        <target>Ветер и дождь</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherLightRainShowers" datatype="html">
+        <source>Light rain showers</source>
+        <target>Небольшие дождевые ливни</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherChanceOfShowers" datatype="html">
+        <source>Chance of showers</source>
+        <target>Возможны ливни</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherScatteredShowers" datatype="html">
+        <source>Scattered showers</source>
+        <target>Местами ливни</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherRainShowers" datatype="html">
+        <source>Rain showers</source>
+        <target>Дождевые ливни</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherHeavyRainShowers" datatype="html">
+        <source>Heavy rain showers</source>
+        <target>Сильные дождевые ливни</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherLightToModerateRain" datatype="html">
+        <source>Light to moderate rain</source>
+        <target>Небольшой до умеренного дождь</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherModerateToHeavyRain" datatype="html">
+        <source>Moderate to heavy rain</source>
+        <target>Умеренный до сильного дождь</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherRain" datatype="html">
+        <source>Rain</source>
+        <target>Дождь</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherLightRain" datatype="html">
+        <source>Light rain</source>
+        <target>Небольшой дождь</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherHeavyRain" datatype="html">
+        <source>Heavy rain</source>
+        <target>Сильный дождь</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherRainPeriodicallyHeavy" datatype="html">
+        <source>Periodically heavy rain</source>
+        <target>Периодически сильный дождь</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherLightSnowShowers" datatype="html">
+        <source>Light snow showers</source>
+        <target>Небольшие снежные ливни</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherChanceOfSnowShowers" datatype="html">
+        <source>Chance of snow showers</source>
+        <target>Возможны снежные ливни</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherScatteredSnowShowers" datatype="html">
+        <source>Scattered snow showers</source>
+        <target>Местами снежные ливни</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherSnowShowers" datatype="html">
+        <source>Snow showers</source>
+        <target>Снежные ливни</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherHeavySnowShowers" datatype="html">
+        <source>Heavy snow showers</source>
+        <target>Сильные снежные ливни</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherLightToModerateSnow" datatype="html">
+        <source>Light to moderate snow</source>
+        <target>Небольшой до умеренного снег</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherModerateToHeavySnow" datatype="html">
+        <source>Moderate to heavy snow</source>
+        <target>Умеренный до сильного снег</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherSnow" datatype="html">
+        <source>Snow</source>
+        <target>Снег</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherLightSnow" datatype="html">
+        <source>Light snow</source>
+        <target>Небольшой снег</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherHeavySnow" datatype="html">
+        <source>Heavy snow</source>
+        <target>Сильный снег</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherSnowstorm" datatype="html">
+        <source>Snowstorm</source>
+        <target>Снежная буря</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherSnowPeriodicallyHeavy" datatype="html">
+        <source>Periodically heavy snow</source>
+        <target>Периодически сильный снег</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherHeavySnowstorm" datatype="html">
+        <source>Heavy snowstorm</source>
+        <target>Сильная снежная буря</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherBlowingSnow" datatype="html">
+        <source>Blowing snow</source>
+        <target>Метель</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherRainAndSnow" datatype="html">
+        <source>Rain and snow</source>
+        <target>Дождь со снегом</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherHail" datatype="html">
+        <source>Hail</source>
+        <target>Град</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherHailShowers" datatype="html">
+        <source>Hail showers</source>
+        <target>Градовые ливни</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherThunderstorm" datatype="html">
+        <source>Thunderstorm</source>
+        <target>Гроза</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherThundershower" datatype="html">
+        <source>Thundershower</source>
+        <target>Грозовой ливень</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherLightThunderstormRain" datatype="html">
+        <source>Light thunderstorm rain</source>
+        <target>Небольшой грозовой дождь</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherScatteredThunderstorms" datatype="html">
+        <source>Scattered thunderstorms</source>
+        <target>Местами грозы</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="weatherHeavyThunderstorm" datatype="html">
+        <source>Heavy thunderstorm</source>
+        <target>Сильная гроза</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-pipe.ts</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationUnspecified" datatype="html">
+        <source>Weather conditions unspecified. Check local forecast before planning outdoor activities.</source>
+        <target>Погодные условия не указаны. Проверьте местный прогноз перед планированием мероприятий на открытом воздухе.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">4</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationClear" datatype="html">
+        <source>Perfect weather for outdoor activities. Use sunscreen if spending extended time outside.</source>
+        <target>Идеальная погода для мероприятий на открытом воздухе. Используйте солнцезащитный крем при длительном пребывании на улице.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationMostlyClear" datatype="html">
+        <source>Great conditions for outdoor plans. Light jacket may be needed in the evening.</source>
+        <target>Отличные условия для планов на открытом воздухе. Вечером может понадобиться легкая куртка.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">6</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationPartlyCloudy" datatype="html">
+        <source>Good weather for outdoor activities. Clouds may provide natural sun protection.</source>
+        <target>Хорошая погода для мероприятий на открытом воздухе. Облака могут обеспечить естественную защиту от солнца.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationMostlyCloudy" datatype="html">
+        <source>Suitable for most outdoor activities. Keep a light jacket handy as it may feel cooler.</source>
+        <target>Подходит для большинства мероприятий на открытом воздухе. Держите под рукой легкую куртку, так как может ощущаться прохлада.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationCloudy" datatype="html">
+        <source>Overcast conditions. Good for outdoor walks but limited sunlight exposure.</source>
+        <target>Пасмурные условия. Хорошо для прогулок на открытом воздухе, но ограниченное воздействие солнечного света.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">9</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationWindy" datatype="html">
+        <source>Secure loose objects. Consider postponing activities involving small items or umbrellas.</source>
+        <target>Закрепите незакрепленные предметы. Рассмотрите возможность переноса мероприятий с участием мелких предметов или зонтов.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationWindAndRain" datatype="html">
+        <source>Avoid unnecessary travel. Use waterproof clothing and sturdy umbrella if going out.</source>
+        <target>Избегайте ненужных поездок. Используйте водонепроницаемую одежду и прочный зонт, если выходите на улицу.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationLightRainShowers" datatype="html">
+        <source>Carry an umbrella or light raincoat. Outdoor activities possible with protection.</source>
+        <target>Носите с собой зонт или легкий дождевик. Мероприятия на открытом воздухе возможны с защитой.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationChanceOfShowers" datatype="html">
+        <source>Have rain gear available. Consider flexible indoor/outdoor plans.</source>
+        <target>Имейте при себе дождевую экипировку. Рассмотрите гибкие планы внутри/снаружи помещений.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationScatteredShowers" datatype="html">
+        <source>Keep rain protection handy. Plan activities with shelter options nearby.</source>
+        <target>Держите защиту от дождя под рукой. Планируйте мероприятия с вариантами укрытия поблизости.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationRainShowers" datatype="html">
+        <source>Use waterproof clothing. Consider indoor alternatives for important plans.</source>
+        <target>Используйте водонепроницаемую одежду. Рассмотрите внутренние альтернативы для важных планов.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationHeavyRainShowers" datatype="html">
+        <source>Postpone outdoor activities. If going out, wear full waterproof gear.</source>
+        <target>Отложите мероприятия на открытом воздухе. Если выходите, наденьте полную водонепроницаемую экипировку.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationLightToModerateRain" datatype="html">
+        <source>Waterproof jacket recommended. Outdoor activities may require rescheduling.</source>
+        <target>Рекомендуется водонепроницаемая куртка. Мероприятия на открытом воздухе могут потребовать переноса.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationModerateToHeavyRain" datatype="html">
+        <source>Avoid outdoor exposure. Use proper rain gear if travel is essential.</source>
+        <target>Избегайте пребывания на открытом воздухе. Используйте соответствующую дождевую экипировку, если поездка необходима.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationRain" datatype="html">
+        <source>Carry umbrella and waterproof footwear. Limit time spent outdoors.</source>
+        <target>Носите зонт и водонепроницаемую обувь. Ограничьте время, проводимое на открытом воздухе.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationLightRain" datatype="html">
+        <source>Light rain protection sufficient. Short outdoor activities acceptable.</source>
+        <target>Легкой защиты от дождя достаточно. Короткие мероприятия на открытом воздухе допустимы.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationHeavyRain" datatype="html">
+        <source>Stay indoors if possible. If driving, reduce speed and increase following distance.</source>
+        <target>Оставайтесь в помещении, если это возможно. Если ведете машину, снизьте скорость и увеличьте дистанцию.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationRainPeriodicallyHeavy" datatype="html">
+        <source>Be prepared for sudden downpours. Have emergency rain gear available.</source>
+        <target>Будьте готовы к внезапным ливням. Имейте при себе аварийную дождевую экипировку.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationLightSnowShowers" datatype="html">
+        <source>Wear warm, waterproof footwear. Roads may be slippery.</source>
+        <target>Носите теплую, водонепроницаемую обувь. Дороги могут быть скользкими.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationChanceOfSnowShowers" datatype="html">
+        <source>Prepare for possible snow. Keep winter gear accessible.</source>
+        <target>Подготовьтесь к возможному снегу. Держите зимнюю экипировку доступной.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationScatteredSnowShowers" datatype="html">
+        <source>Dress in layers. Allow extra travel time due to potential road conditions.</source>
+        <target>Одевайтесь слоями. Выделите дополнительное время на поездку из-за возможных дорожных условий.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationSnowShowers" datatype="html">
+        <source>Wear insulated, waterproof clothing. Use caution on sidewalks and roads.</source>
+        <target>Носите утепленную, водонепроницаемую одежду. Будьте осторожны на тротуарах и дорогах.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationHeavySnowShowers" datatype="html">
+        <source>Consider postponing travel. If going out, wear full winter protection.</source>
+        <target>Рассмотрите возможность переноса поездки. Если выходите, наденьте полную зимнюю защиту.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationLightToModerateSnow" datatype="html">
+        <source>Dress warmly and wear boots. Drive carefully, roads may be slick.</source>
+        <target>Одевайтесь тепло и носите ботинки. Водите осторожно, дороги могут быть скользкими.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationModerateToHeavySnow" datatype="html">
+        <source>Limit travel to essential trips. Use winter tires if driving.</source>
+        <target>Ограничьте поездки только необходимыми. Используйте зимние шины, если ведете машину.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationSnow" datatype="html">
+        <source>Wear winter coat, gloves, and hat. Allow extra time for commuting.</source>
+        <target>Носите зимнее пальто, перчатки и шапку. Выделите дополнительное время на поездку.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationLightSnow" datatype="html">
+        <source>Light winter clothing appropriate. Watch for slippery patches.</source>
+        <target>Легкая зимняя одежда уместна. Следите за скользкими участками.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationHeavySnow" datatype="html">
+        <source>Stay indoors if possible. If shoveling, take frequent breaks.</source>
+        <target>Оставайтесь в помещении, если возможно. Если убираете снег, делайте частые перерывы.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationSnowstorm" datatype="html">
+        <source>Avoid all unnecessary travel. Stay indoors and keep emergency supplies ready.</source>
+        <target>Избегайте всех ненужных поездок. Оставайтесь в помещении и держите аварийные запасы наготове.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationSnowPeriodicallyHeavy" datatype="html">
+        <source>Be prepared for intense snow bursts. Have emergency kit available.</source>
+        <target>Будьте готовы к интенсивным снежным порывам. Имейте при себе аварийный набор.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationHeavySnowstorm" datatype="html">
+        <source>Remain indoors. Follow local emergency advisories and warnings.</source>
+        <target>Оставайтесь в помещении. Следуйте местным рекомендациям и предупреждениям о чрезвычайных ситуациях.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationBlowingSnow" datatype="html">
+        <source>Poor visibility expected. Avoid travel and protect exposed skin from wind chill.</source>
+        <target>Ожидается плохая видимость. Избегайте поездок и защитите открытую кожу от ветра.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationRainAndSnow" datatype="html">
+        <source>Wear waterproof, insulated clothing. Conditions may be particularly slippery.</source>
+        <target>Носите водонепроницаемую, утепленную одежду. Условия могут быть особенно скользкими.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationHail" datatype="html">
+        <source>Seek immediate shelter. Protect vehicles if possible. Avoid windows.</source>
+        <target>Немедленно укройтесь. Защитите транспортные средства, если возможно. Избегайте окон.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationHailShowers" datatype="html">
+        <source>Stay indoors during hailstorms. Protect property from potential damage.</source>
+        <target>Оставайтесь в помещении во время града. Защитите имущество от потенциального ущерба.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationThunderstorm" datatype="html">
+        <source>Seek indoor shelter immediately. Avoid using electrical equipment and plumbing.</source>
+        <target>Немедленно укройтесь в помещении. Избегайте использования электрического оборудования и водопровода.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationThundershower" datatype="html">
+        <source>Postpone outdoor activities. Wait 30 minutes after last thunder before going outside.</source>
+        <target>Отложите мероприятия на открытом воздухе. Подождите 30 минут после последнего грома, прежде чем выходить на улицу.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationLightThunderstormRain" datatype="html">
+        <source>Stay alert for lightning. Have indoor alternatives ready.</source>
+        <target>Будьте начеку в отношении молний. Имейте готовые альтернативы в помещении.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationScatteredThunderstorms" datatype="html">
+        <source>Monitor weather alerts. Be prepared to seek shelter quickly.</source>
+        <target>Следите за погодными предупреждениями. Будьте готовы быстро укрыться.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="recommendationHeavyThunderstorm" datatype="html">
+        <source>Stay in a sturdy building. Avoid contact with conductive surfaces.</source>
+        <target>Оставайтесь в прочном здании. Избегайте контакта с проводящими поверхностями.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/pipes/weather-condition-recomendation-pipe.ts</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

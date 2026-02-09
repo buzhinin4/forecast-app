@@ -1,0 +1,50 @@
+:host {
+  h3 {
+    margin-bottom: var(--gap-sm);
+    color: var(--color-text-main);
+  }
+
+  .detailed-comparison {
+    padding: var(--gap-md);
+    background-color: var(--color-bg-accent);
+    border-radius: var(--radius-md);
+    display: flex;
+    overflow-x: auto;
+  }
+
+  .weather-table {
+    margin: 0 auto;
+    tr {
+      width: 100%;
+    }
+
+    th,
+    td {
+      margin: 0;
+      padding: var(--gap-sm) var(--gap-md);
+    }
+
+    td,
+    th {
+      border-bottom: var(--border-md) solid var(--color-border);
+      border-right: var(--border-md) solid var(--color-border);
+    }
+
+    td:last-child,
+    th:last-child {
+      border-right: none;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .metric {
+      text-align: left;
+    }
+
+    .condition {
+      text-align: center;
+    }
+  }
+}

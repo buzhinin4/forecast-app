@@ -1,0 +1,60 @@
+<div class="background"></div>
+
+<div class="form-div">
+  <h1 i18n>
+    @if (isSignIn) {
+      Sign in
+    } @else {
+      Sign up
+    }
+  </h1>
+
+  <form [formGroup]="form" (ngSubmit)="onSubmit()">
+    @for (field of fields; track $index) {
+      <div class="form-field">
+        <label [for]="field.id">{{ field.label }}</label>
+        <input
+          [id]="field.id"
+          [type]="field.type"
+          [formControlName]="field.controlName"
+          [placeholder]="field.placeholder"
+          [class.invalid]="getFieldControl(field)?.invalid && getFieldControl(field)?.touched"
+          i18n
+          addTrim
+        />
+
+        @if (getFieldControl(field)?.invalid && getFieldControl(field)?.touched) {
+          <div class="error-container">
+            @for (error of getFieldErrors(field); track $index) {
+              <span class="error-message">{{ error }}</span>
+            }
+          </div>
+        }
+      </div>
+    }
+
+    @if (errorMsg) {
+      <div class="server-error">
+        <span class="error-message">{{ errorMsg }}</span>
+      </div>
+    }
+
+    <button type="submit" i18n>
+      {{ isSignIn ? 'Sign in' : 'Sign up' }}
+    </button>
+    <hr />
+    <button type="button" class="google-btn" (click)="authWithGoogle()" i18n>
+      Sign in with Google
+    </button>
+  </form>
+
+  <span class="link" i18n>
+    @if (isSignIn) {
+      Don't have account?
+      <a routerLink="/auth/register">Sign up now</a>
+    } @else {
+      Do you have account?
+      <a routerLink="/auth/login">Sign in now</a>
+    }
+  </span>
+</div>

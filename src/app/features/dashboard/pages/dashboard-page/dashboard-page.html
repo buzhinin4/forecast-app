@@ -1,0 +1,61 @@
+<div class="header">
+  <div class="header__info">
+    <div>
+      <h1 i18n>Glad to see you, {{ authUser!.name }}</h1>
+      <p>{{ currentDate | date: 'dd.MM.yyyy' }}</p>
+    </div>
+    <div class="header__navigation">
+      <button (click)="goToCompare()" i18n>
+        Compare cities
+        <svg icon="compare" class="svg-compare"></svg>
+      </button>
+      <button (click)="goToSettings()">
+        <svg icon="settings"></svg>
+      </button>
+    </div>
+  </div>
+  <app-search-cities></app-search-cities>
+</div>
+
+@if (popularCities().length || (favoriteCities().length && !isAdmin())) {
+  <div class="cities">
+    <div class="filters-list">
+      @if (countryFilter()) {
+        <div class="filters-item active-filter" (click)="selectCountry('')">
+          {{ countryFilter() }}
+        </div>
+      }
+      @for (country of countries(); track $index) {
+        <div class="filters-item" (click)="selectCountry(country)">
+          {{ country }}
+        </div>
+      }
+    </div>
+
+    @if (favoriteCities().length && !isAdmin()) {
+      <div class="favorite-cities-section">
+        <h2 i18n>Favorite cities</h2>
+        <div class="favorite-cities">
+          @for (city of sortedFavoriteCities(); track $index) {
+            <app-city-card type="favorite" [city]="city" (click)="goToCity(city)"></app-city-card>
+          }
+        </div>
+      </div>
+    }
+
+    @if (popularCities().length) {
+      <div class="popular-cities-section">
+        <h2 i18n>Most popular cities</h2>
+        <div class="popular-cities">
+          @for (city of sortedPopularCities(); track $index) {
+            <app-city-card
+              [type]="isAdmin() ? 'popular' : 'origin'"
+              [city]="city"
+              (click)="goToCity(city)"
+            ></app-city-card>
+          }
+        </div>
+      </div>
+    }
+  </div>
+}

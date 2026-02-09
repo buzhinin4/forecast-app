@@ -1,0 +1,269 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  background-color: var(--color-bg-secondary);
+  padding: var(--gap-md);
+
+  .settings-container {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .settings-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--gap-md);
+
+    .go-back,
+    .log-out {
+      padding: var(--gap-sm);
+      border-radius: var(--radius-md);
+      border: var(--border-md) solid var(--color-border);
+      background-color: var(--color-btn-secondary);
+      box-shadow: var(--shadow-sm);
+      transition: all var(--transition-fast);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      svg {
+        color: var(--color-text-main);
+        width: var(--svg-sm);
+        height: var(--svg-sm);
+      }
+
+      &:hover {
+        box-shadow: var(--shadow-md);
+        transform: translateY(-1px);
+      }
+
+      &:active {
+        transform: translateY(0);
+      }
+    }
+
+    .settings-title {
+      color: var(--color-text-main);
+      font-weight: var(--font-weight-bold);
+      text-align: center;
+    }
+  }
+
+  .settings-content {
+    background-color: var(--color-bg-main);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .settings-section {
+    padding: var(--gap-lg);
+
+    .section-title {
+      font-size: var(--font-h3);
+      color: var(--color-text-secondary);
+      margin-bottom: var(--gap-md);
+      font-weight: var(--font-weight-medium);
+    }
+  }
+
+  .settings-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--gap-md);
+    background-color: var(--color-bg-accent);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--gap-md);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    border: var(--border-md) solid transparent;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--color-border);
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+
+    .settings-item-info {
+      display: flex;
+      align-items: center;
+      gap: var(--gap-md);
+    }
+
+    .settings-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      svg {
+        width: var(--svg-md);
+        height: var(--svg-md);
+        color: var(--color-text-main);
+      }
+    }
+
+    .settings-text {
+      h3 {
+        font-size: var(--font-h3);
+        color: var(--color-text-main);
+        margin: 0 0 var(--gap-mn) 0;
+        font-weight: var(--font-weight-medium);
+      }
+
+      p {
+        font-size: var(--font-p);
+        color: var(--color-text-secondary);
+        margin: 0;
+      }
+    }
+
+    .settings-value {
+      font-size: var(--font-h4);
+      font-weight: var(--font-weight-bold);
+      color: var(--color-btn-primary-text);
+      padding: var(--gap-sm) var(--gap-md);
+      background-color: var(--color-btn-primary);
+      border-radius: var(--radius-md);
+      min-width: 60px;
+      text-align: center;
+      transition: all var(--transition-fast);
+
+      &.with-flag {
+        display: flex;
+        align-items: center;
+        gap: var(--gap-sm);
+        min-width: 120px;
+        justify-content: center;
+      }
+    }
+
+    .language-flag {
+      width: var(--svg-sm);
+      height: var(--svg-sm);
+    }
+  }
+
+  .theme-toggle {
+    display: flex;
+    align-items: center;
+    gap: var(--gap-sm);
+    padding: 4px;
+    background-color: var(--color-btn-primary);
+    border-radius: var(--radius-lg);
+    position: relative;
+
+    .toggle-label {
+      font-size: var(--font-h4);
+      font-weight: var(--font-weight-bold);
+      color: var(--color-btn-primary-text);
+      padding: 0 var(--gap-sm);
+      transition: color var(--transition-fast);
+    }
+
+    .toggle-switch {
+      width: 52px;
+      height: 28px;
+      background-color: var(--color-bg-secondary);
+      border-radius: 20px;
+      position: relative;
+      cursor: pointer;
+
+      &.active {
+        .toggle-slider {
+          transform: translateX(24px);
+        }
+      }
+
+      .toggle-slider {
+        position: absolute;
+        top: 2px;
+        left: 2px;
+        width: 24px;
+        height: 24px;
+        background-color: var(--color-bg-accent);
+        border-radius: 50%;
+        transition: transform var(--transition-fast);
+        box-shadow: var(--shadow-md);
+      }
+    }
+  }
+
+  .city-select-wrapper {
+    position: relative;
+    min-width: 180px;
+
+    .city-select {
+      width: 100%;
+      padding: var(--gap-sm) var(--gap-md);
+      padding-right: 40px;
+      background-color: var(--color-bg-secondary);
+      border: var(--border-md) solid var(--color-border);
+      border-radius: var(--radius-md);
+      color: var(--color-text-main);
+      font-size: var(--font-p);
+      font-weight: var(--font-weight-medium);
+      cursor: pointer;
+      appearance: none;
+      transition: all var(--transition-fast);
+
+      &:hover {
+        border-color: var(--color-btn-primary);
+      }
+
+      &:focus {
+        outline: none;
+        border-color: var(--color-btn-primary);
+        box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+      }
+
+      option {
+        background-color: var(--color-bg-main);
+        color: var(--color-text-main);
+        padding: var(--gap-sm);
+      }
+    }
+  }
+
+  @keyframes pulse {
+    0% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.05);
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+
+  .settings-value.active,
+  .theme-toggle.active .toggle-switch {
+    animation: pulse 0.3s ease;
+  }
+}
+
+@media (max-width: 1024px) {
+  .settings-item {
+    flex-direction: column;
+    gap: var(--gap-md);
+
+    .settings-item-info {
+      flex-direction: column;
+      text-align: center;
+
+      svg {
+        width: var(--svg-lg);
+        height: var(--svg-lg);
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+<h3 i18n>Hourly Forecast</h3>
+<div class="hourly-list">
+  @for (hour of hourlyForecast(); track $index) {
+    <div class="hourly-item">
+      <span class="hour-time">{{ hour.displayDateTime | weatherDatePipe | date: 'HH:mm' }}</span>
+      <img
+        [src]="hour.weatherCondition.iconBaseUri + '.png'"
+        [alt]="hour.weatherCondition.type | weatherConditionPipe"
+      />
+      <span class="hour-temp">{{ hour?.temperature?.degrees }}°{{ temperatureUnit() }}</span>
+    </div>
+  }
+</div>

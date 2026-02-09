@@ -1,0 +1,34 @@
+<div class="city-detail-header">
+  <button class="go-back" (click)="goBack()">
+    <svg icon="back"></svg>
+  </button>
+</div>
+<div class="city-detail-info">
+  <div class="city-detail-info_header">
+    <h2 i18n>Compare Cities</h2>
+  </div>
+  @if (!comparedCities().length) {
+    <div class="empty-state"><p i18n>You have not selected cities for comparison</p></div>
+  } @else if (isLoading()) {
+    <app-loading></app-loading>
+  } @else {
+    <div class="city-detail-header">
+      @for (city of comparedCities(); track $index) {
+        <app-city-card type="compare" [city]="city" (click)="goToCity(city)"></app-city-card>
+      }
+    </div>
+    @if (historyForecast().length > 0) {
+      <app-history-comparison
+        [historyForecast]="historyForecast()"
+        [cities]="comparedCities()"
+      ></app-history-comparison>
+    }
+
+    @if (currentWeather().length > 0) {
+      <app-current-comparison
+        [currentWeather]="currentWeather()"
+        [cities]="comparedCities()"
+      ></app-current-comparison>
+    }
+  }
+</div>

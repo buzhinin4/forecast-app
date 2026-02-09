@@ -1,0 +1,25 @@
+$fonts-path: '/assets/fonts';
+
+$roboto-weights: (
+  'Light': 300,
+  'Medium': 500,
+  'Bold': 700,
+  'ExtraBold': 800,
+);
+
+@each $name, $weight in $roboto-weights {
+  @font-face {
+    font-family: 'Roboto';
+    src: url('#{$fonts-path}/Roboto-#{$name}.ttf') format('truetype');
+    font-weight: $weight;
+    font-style: normal;
+    font-display: swap;
+  }
+}
+
+$main-font: 'Roboto', sans-serif;
+
+html,
+body {
+  font-family: $main-font;
+}

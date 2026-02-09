@@ -1,0 +1,49 @@
+@if (currentWeather()) {
+  @if (type() === 'popular') {
+    <button (click)="togglePopular(city(), $event)">
+      <svg icon="unpin"></svg>
+    </button>
+  }
+  @if (type() === 'favorite') {
+    <button (click)="toggleFavorite(city(), $event)">
+      <svg icon="favorite-filled"></svg>
+    </button>
+  }
+  @if (type() === 'compare') {
+    <button (click)="toggleCompare(city(), $event)">
+      <svg icon="bin"></svg>
+    </button>
+  }
+  <div class="city-info">
+    <h3 class="city-name">
+      {{ city().city }}
+    </h3>
+    <p class="country-name">
+      {{ city().country }}
+    </p>
+  </div>
+
+  <div class="day-condition">
+    <div class="weather-condition">
+      <img [src]="weatherIcon" [alt]="weatherCondition | weatherConditionPipe" />
+      <p>{{ weatherCondition | weatherConditionPipe }}</p>
+    </div>
+    <div class="temperature-section">
+      <p class="current-temperature">{{ currentTemperature }}°{{ temperatureUnit() }}</p>
+      <p i18n>Feels like {{ feelsLikeTemperature }}°{{ temperatureUnit() }}</p>
+    </div>
+  </div>
+
+  <div class="day-temp-range">
+    <div class="max-temp">
+      <span class="detail-label" i18n>max</span>
+      <span class="day-temp">{{ maxTemperature }}°{{ temperatureUnit() }}</span>
+    </div>
+    <div class="min-temp">
+      <span class="detail-label" i18n>min</span>
+      <span class="day-temp">{{ minTemperature }}°{{ temperatureUnit() }}</span>
+    </div>
+  </div>
+} @else {
+  <app-loading></app-loading>
+}

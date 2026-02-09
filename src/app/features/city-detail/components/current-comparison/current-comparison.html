@@ -1,0 +1,69 @@
+<h3 i18n>Detailed Comparison</h3>
+<div class="detailed-comparison">
+  <table class="weather-table">
+    <thead>
+      <tr>
+        <th class="metric" i18n>Metric</th>
+        @for (city of cities(); track $index) {
+          <th class="city-name">{{ city.city }}</th>
+        }
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="metric" i18n>Temperature</td>
+        @for (weather of mappedWeather(); track $index) {
+          <td class="condition">{{ weather.currentTemperature }}°{{ temperatureUnit() }}</td>
+        }
+      </tr>
+      <tr>
+        <td class="metric" i18n>Feels like</td>
+        @for (weather of mappedWeather(); track $index) {
+          <td class="condition">{{ weather.feelsLikeTemperature }}°{{ temperatureUnit() }}</td>
+        }
+      </tr>
+      <tr>
+        <td class="metric" i18n>Weather condition</td>
+        @for (weather of mappedWeather(); track $index) {
+          <td class="condition">{{ weather.weatherCondition | weatherConditionPipe }}</td>
+        }
+      </tr>
+      <tr>
+        <td class="metric" i18n>Humidity</td>
+        @for (weather of mappedWeather(); track $index) {
+          <td class="condition">{{ weather.humidity }} %</td>
+        }
+      </tr>
+      <tr>
+        <td class="metric" i18n>Pressure</td>
+        @for (weather of mappedWeather(); track $index) {
+          <td class="condition" i18n>{{ weather.airPressure }} hPa</td>
+        }
+      </tr>
+      <tr>
+        <td class="metric" i18n>Wind</td>
+        @for (weather of mappedWeather(); track $index) {
+          <td class="condition" i18n>{{ weather.windSpeed }} km/h {{ weather.windDirection }}</td>
+        }
+      </tr>
+      <tr>
+        <td class="metric" i18n>Visibility</td>
+        @for (weather of mappedWeather(); track $index) {
+          <td class="condition" i18n>{{ weather.visibility }} km</td>
+        }
+      </tr>
+      <tr>
+        <td class="metric" i18n>Precipitation</td>
+        @for (weather of mappedWeather(); track $index) {
+          <td class="condition" i18n>{{ weather.precipitation }} mm</td>
+        }
+      </tr>
+      <tr>
+        <td class="metric" i18n>UV Index</td>
+        @for (weather of mappedWeather(); track $index) {
+          <td class="condition">{{ weather.uvIndex }}</td>
+        }
+      </tr>
+    </tbody>
+  </table>
+</div>

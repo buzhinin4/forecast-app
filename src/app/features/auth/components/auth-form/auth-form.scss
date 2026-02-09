@@ -1,0 +1,130 @@
+:host {
+  display: grid;
+  grid-template-columns: 1fr 500px;
+  min-height: 100vh;
+}
+
+.background {
+  background: url('/assets/imgs/authBg.jpg') center / cover no-repeat;
+}
+
+.form-div {
+  padding: var(--gap-lg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: var(--color-bg-main);
+
+  h1 {
+    margin-bottom: var(--gap-md);
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .form-field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: var(--gap-sm);
+  }
+
+  label {
+    padding-left: var(--gap-sm);
+  }
+
+  input {
+    padding: var(--gap-sm);
+    border: var(--border-md) solid var(--color-border);
+    border-radius: var(--radius-md);
+  }
+
+  .error-container {
+    padding-left: var(--gap-sm);
+  }
+
+  .error-message {
+    color: var(--color-err);
+    font-size: var(--font-label);
+    font-weight: 300;
+  }
+
+  button {
+    padding: var(--gap-sm);
+    border: none;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+  }
+
+  button[type='submit'] {
+    margin: var(--gap-sm) 0 var(--gap-mn) 0;
+    background: var(--color-btn-primary);
+    color: var(--color-btn-primary-text);
+  }
+
+  .google-btn {
+    margin: var(--gap-mn) 0;
+    background: var(--color-btn-secondary);
+    color: var(--color-text-main);
+  }
+
+  button:hover {
+    box-shadow: var(--shadow-md);
+  }
+
+  hr {
+    border: var(--border-sm) solid var(--color-border);
+  }
+
+  .link {
+    text-align: center;
+  }
+
+  .link a {
+    color: var(--color-btn-primary);
+  }
+}
+
+@media (max-width: 1024px) {
+  :host {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    position: relative;
+  }
+
+  .background {
+    grid-row: 1;
+    grid-column: 1;
+    height: 100%;
+    min-height: 100vh;
+  }
+
+  .form-div {
+    grid-row: 1;
+    grid-column: 1;
+    position: relative;
+    z-index: 2;
+
+    max-width: 480px;
+    width: 90%;
+    margin: 0 auto;
+
+    align-self: center;
+    justify-self: center;
+
+    background: var(--color-bg-main);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+
+    padding: var(--gap-lg);
+  }
+
+  @media (max-width: 480px) {
+    .form-div {
+      width: 95%;
+      padding: var(--gap-md);
+      max-width: 100%;
+    }
+  }
+}

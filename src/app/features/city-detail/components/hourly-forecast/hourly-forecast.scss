@@ -1,0 +1,38 @@
+:host {
+  h3 {
+    margin-bottom: var(--gap-sm);
+    color: var(--color-text-main);
+  }
+
+  .hourly-list {
+    display: flex;
+    overflow-x: auto;
+    gap: var(--gap-sm);
+    padding: var(--gap-sm) 0;
+
+    .hourly-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: var(--gap-md);
+      background: var(--color-bg-accent);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      min-width: 100px;
+
+      .hour-time {
+        color: var(--color-text-main);
+      }
+
+      img {
+        width: var(--svg-md);
+        height: var(--svg-md);
+        margin: var(--gap-sm) 0;
+      }
+
+      .hour-temp {
+        color: var(--color-text-main);
+      }
+    }
+  }
+}

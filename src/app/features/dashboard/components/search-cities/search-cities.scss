@@ -1,0 +1,192 @@
+:host {
+  display: block;
+  position: relative;
+  width: 100%;
+
+  .search-input {
+    width: 100%;
+    padding: var(--gap-sm) var(--gap-lg);
+    font-size: var(--font-p);
+    color: var(--color-text-main);
+    background-color: var(--color-bg-secondary);
+    border: var(--border-md) solid var(--color-border);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-base);
+    box-shadow: var(--shadow-sm);
+    box-sizing: border-box;
+
+    &:focus {
+      outline: none;
+      border-color: var(--color-sky);
+      box-shadow: var(--shadow-md), var(--shadow-sm);
+    }
+  }
+
+  .search-svg,
+  .history-svg {
+    position: absolute;
+    top: var(--gap-sm);
+    color: var(--color-text-main);
+    width: var(--svg-sm);
+    height: var(--svg-sm);
+  }
+
+  .search-svg {
+    left: var(--gap-sm);
+  }
+
+  .history-svg {
+    right: var(--gap-sm);
+    cursor: pointer;
+
+    &:hover {
+      transform: translateY(-1px);
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+  }
+
+  .suggestions-list,
+  .history-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    margin-top: var(--gap-mn);
+    padding: var(--gap-sm) 0;
+    background-color: var(--color-bg-secondary);
+    border: var(--border-md) solid var(--color-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+    z-index: 1000;
+    max-height: 320px;
+    overflow-y: auto;
+    list-style: none;
+    animation: fadeIn var(--transition-base);
+
+    &::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    &::-webkit-scrollbar-track {
+      background: var(--color-bg-main);
+      border-radius: var(--radius-sm);
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background: var(--color-cloud);
+      border-radius: var(--radius-sm);
+
+      &:hover {
+        background: var(--color-text-secondary);
+      }
+    }
+  }
+
+  .suggestion-item,
+  .history-item {
+    padding: var(--gap-sm) var(--gap-md);
+    font-size: var(--font-p);
+    color: var(--color-text-main);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    position: relative;
+    overflow: hidden;
+
+    &:hover {
+      background-color: var(--color-bg-accent);
+      color: var(--color-sky);
+    }
+
+    &:active {
+      background-color: var(--color-bg-main);
+      transition: none;
+    }
+
+    &:not(:last-child) {
+      border-bottom: var(--border-sm) solid var(--color-border);
+    }
+
+    &.active {
+      background-color: var(--color-bg-accent);
+      color: var(--color-sky);
+    }
+  }
+
+  .clear-history {
+    display: flex;
+    padding: var(--gap-sm) var(--gap-sm);
+    margin: 0 var(--gap-sm);
+    border-radius: var(--radius-md);
+    border: var(--border-md) solid var(--color-border);
+    background-color: var(--color-bg-accent);
+    box-shadow: var(--shadow-sm);
+    transition: all var(--transition-fast);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+    svg {
+      margin-left: var(--gap-mn);
+      color: var(--color-text-main);
+      width: var(--svg-sm);
+      height: var(--svg-sm);
+    }
+
+    &:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-1px);
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+  }
+}
+
+.error-message {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: var(--gap-mn);
+  padding: var(--gap-sm) var(--gap-md);
+  background-color: var(--color-err);
+  border: var(--border-md) solid var(--color-err);
+  border-radius: var(--radius-md);
+  color: var(--color-err);
+  font-size: var(--font-label);
+  z-index: 1001;
+  animation: fadeIn var(--transition-base);
+}
+
+.no-results {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: var(--gap-mn);
+  padding: var(--gap-md);
+  background-color: var(--color-bg-secondary);
+  border: var(--border-md) solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text-secondary);
+  text-align: center;
+  font-size: var(--font-p);
+  z-index: 1000;
+  animation: fadeIn var(--transition-base);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "/google-maps-api": {
+    "target": "https://maps.googleapis.com",
+    "secure": true,
+    "changeOrigin": true,
+    "pathRewrite": {
+      "^/google-maps-api": ""
+    },
+    "logLevel": "debug"
+  },
+  "/google-weather-api": {
+    "target": "https://weather.googleapis.com",
+    "secure": true,
+    "changeOrigin": true,
+    "pathRewrite": {
+      "^/google-weather-api": ""
+    },
+    "logLevel": "debug"
+  }
+}

@@ -1,0 +1,78 @@
+:host {
+  display: block;
+  padding: var(--gap-md);
+  background-color: var(--color-bg-secondary);
+
+  .city-detail-header {
+    margin-bottom: var(--gap-md);
+    display: flex;
+    justify-content: start;
+    align-items: center;
+
+    button {
+      padding: var(--gap-sm);
+      border-radius: var(--radius-md);
+      border: var(--border-md) solid var(--color-border);
+      background-color: var(--color-bg-accent);
+      box-shadow: var(--shadow-sm);
+      transition: all var(--transition-fast);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      svg {
+        color: var(--color-text-main);
+        width: var(--svg-sm);
+        height: var(--svg-sm);
+      }
+
+      &:hover {
+        box-shadow: var(--shadow-md);
+        transform: translateY(-1px);
+      }
+
+      &:active {
+        transform: translateY(0);
+      }
+    }
+
+    button:hover {
+      box-shadow: var(--shadow-md);
+    }
+  }
+
+  .city-detail-info {
+    padding: var(--gap-md);
+    background-color: var(--color-bg-main);
+    box-shadow: var(--shadow-lg);
+    border-radius: var(--radius-lg);
+
+    .city-detail-info_header {
+      text-align: center;
+      margin-bottom: var(--gap-md);
+    }
+
+    .empty-state {
+      padding: var(--gap-md);
+      background: var(--color-bg-accent);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      text-align: center;
+      color: var(--color-text-main);
+    }
+
+    .city-detail-header {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-gap: var(--gap-sm);
+    }
+
+    ::ng-deep {
+      app-history-comparison,
+      app-current-comparison {
+        display: block;
+        margin-bottom: var(--gap-md);
+      }
+    }
+  }
+}

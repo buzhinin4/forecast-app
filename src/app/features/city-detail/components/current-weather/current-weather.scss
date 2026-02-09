@@ -1,0 +1,102 @@
+:host {
+  .general-information-section {
+    display: grid;
+    grid-template-columns: repeat(2, 200px);
+    gap: var(--gap-md);
+    justify-content: center;
+    align-items: end;
+    margin-bottom: var(--gap-md);
+    padding: var(--gap-md);
+    background: var(--color-bg-accent);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+
+    .temperature-section {
+      text-align: center;
+
+      .current-temperature {
+        font-size: var(--font-degrees);
+        color: var(--color-text-main);
+        font-weight: 300;
+      }
+    }
+
+    .weather-condition {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+
+      img {
+        height: var(--svg-lg);
+        width: var(--svg-lg);
+      }
+    }
+  }
+
+  .weather-advisory {
+    margin-bottom: var(--gap-md);
+    padding: var(--gap-md);
+    background: var(--color-bg-accent);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+    text-align: center;
+
+    h4 {
+      margin-bottom: var(--gap-sm);
+    }
+  }
+
+  .weather-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--gap-md);
+    margin-bottom: var(--gap-md);
+
+    .detail-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: var(--color-bg-accent);
+      padding: var(--gap-sm);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+
+      .detail-icon {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: var(--text-main);
+
+        svg {
+          width: var(--svg-md);
+          height: var(--svg-md);
+          color: inherit;
+        }
+      }
+
+      .detail-content {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+
+        .detail-label {
+          color: var(--color-text-secondary);
+        }
+
+        .detail-value {
+          color: var(--color-text-main);
+        }
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .general-information-section {
+      grid-template-columns: repeat(1, 1fr);
+    }
+    .weather-details {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+}
